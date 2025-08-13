@@ -1,0 +1,1002 @@
+application_ID,applicant_name,category,Location,RERA_Number,Nearest_Railway_Station,Distance_from_Railway_Station_km,Type,Carpet_Area_sqft,No_of_Towers,Price_lakhs,price_category,area_size,distance_category,price_per_sqft,price_efficiency,has_rera,location_popularity,location_type
+'240100828416,Sheetal Shamrao Patil,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100139779,Smital Shubham Otari,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100855566,Amol Nana Barkade,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100960014,Saurabh Devidas Palve,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100640019,Amit Laxman Dhaigude,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100855060,Krushna Muktaba Algat,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100365085,Shweta Shamrao Patil,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100409122,Prasad Parshuram Chile,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100480804,Niyaj Bashir Shikalgar,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100391205,Rajesh Vitthal Barkade,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100464424,Abhishek Uttam Labde,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100358953,Pandurang Yashawant Anuse,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100340011,Rajan Vishwanath Kelaskar,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100970802,Nitin Devram Ghuge,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100886322,Minal Sachin Gite,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100528439,Haribhau Karbhari Palwe,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100387127,Rajendra Balu Mane,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100359484,Vishal Gorksha Shirsat,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100311869,Vijay Shankar Bandgar,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100303171,Tanaji Kisan Yamgar,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100541780,Kamlesh Shrirang Hajare,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100103511,Neelam Satish Malve,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100723546,Snehal Balu Hingade,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100358493,Dhanashree Pravin Ingale,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100866910,Sejal Santosh Sawant,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100110178,Sarjerao Dinkar Javale,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100337009,Jayshree Suresh Ravariya,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100417912,Vijay Mahadev Ghamari,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100517753,Jabez Blessyn Mangalam,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100231036,Snehal Prabhakar Gurav,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100720509,Tushar Shivaji Panmand,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100102526,Prakash Dhondiram Bhagat,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100249471,Unde Mukta Namdeo,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100734336,Hemant Sanjay Khalate,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100150147,Sandesh Ramchandra Jangam,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100595588,Sanjay Ramchandra Sakpal,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100946311,Dattatray Baban Kesare,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100614024,Prasad Chandrakant Shintre,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100429707,Vanita Eknath Sarolkar,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100722064,Rahul Ramesh Mutta,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100727700,Meghana Dnyaneshwar Kate,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100318105,Sagar Anil Shinde,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100795812,Uttam Prkash Kasurde,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100271525,Hrushikesh Sanjay Tarade,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100363689,Rupali Hariprasad Shetty,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100943273,Sarvesh Sanjay Mukadam,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100612009,Gore Dattatraya Jotiram,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100650927,Aishwarya Sudhir Shetty,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100573105,Kirankumar Maruti Sanas,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100154802,Suraj Sunil Singh,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100466103,Maruti Shankar Murkar,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100940727,Shifa Shaikh,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100263357,Santosh Rajaram Parab,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100622785,Rahul Ankush Gavali,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100857282,Harshad Narendra Dandekar,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100325320,Darshana Vaibhav Shinde,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100177358,Mukesh Sakaram Choudhary,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100507602,Rakesh Rajaram Khair,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100385747,Abhishek Surendra Tiwari,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100885973,Annasaheb Atmaram Thorat,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100964309,Sandeep Balkrishna Ghagare,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100626391,Jayesh Vijay Patil,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100271575,Amit Anant Mhatre,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100395486,Chitrarekha Sagar Ghag,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100653022,Nikhil Suryakant Sukale,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100644837,Anita Mahesh Ankat,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100659174,Shreya Prashanth Barde,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100302825,Mourya Sonu Lallan,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100995564,Pooja Digambar Navale,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100281326,Nitesh Sahadev Hodabe,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100446191,Santoshi Shashikant Kadam,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100167151,Aniket Nivrutti Kokate,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100861436,Jay Ashok Ghayar,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100854783,Ashish Babulal Agrawal,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100811778,Jagadish Kisan Hande,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100887555,Jayashree Vijay Kadam,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100604418,Keshav Krishna Pitale,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100841990,Jay Rohidas Mumbaikar,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100883468,Atul Kantilal Ligade,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100949011,Snehal Prashant Nikam,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100426780,Khushboo Tushar Aher,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100883492,Dhananjay Janardhan Jamdar,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100688421,Nitin Narayan Patil,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100915237,Tanmay Harishchandra Patil,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100177959,Ganpati Ananda Kadam,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100808746,Aarvi Ajinkya Ghag,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100148780,Namita Harshal Hande,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100225591,Om Singh Verma,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100631106,Poonam Ankit Shinde,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100515907,Abhishek Datta Vetkoli,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100279368,Akshay Sayaji Yadav,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100500047,Somanath Ajinath Pakhare,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100249681,Anant Sakharam Malap,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100845148,Satish Kundlik Shelar,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100988520,Tara Dilip Korhale,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100692591,Vidit Ganesh Jain,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100258416,Rehana Ramjan Mulani,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100741747,Niranjan Maruti Patankar,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100219509,Poonam Sambhaji Yadav,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100616312,Purva Vilas Utekar,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100160639,Chandrakant Vasant Phatak,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100153985,Kiran Shankar Pawar,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100809345,Parameshwaram Chinnaiah Vangari,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100118659,Naresh Balkrushan Jamanu,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100423300,Lekha Dnyaneshwar Bandal,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100446341,Rajnikant Mahadev Bhagat,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100662917,Vanita Laxman Mane,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100330119,Vrushali Rahul Jadhav,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100982921,Dipika Shrungar Phadtare,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100335242,Ram Ishwor Chinde,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100403856,Sushant Prabhakar Gujar,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100504209,Soniya Gurudev Magdum,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100212371,Dakshata Vasant Shinde,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100383382,Sandip Shankar More,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100682907,Reshma Sunil Musale,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100495005,Poonam Pandharinath Gunjal,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100968606,Siddhi Shantaram Dhanawade,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100327583,Amit Ravikant Girkar,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100758178,Prashant Dilip Gole,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100720292,Dattatray Shamrao Bagal,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100585128,Shubham Raju Shinde,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100587690,Rahul Ravindrakumar Dahale,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100933805,Santaji Popat Jadhav,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100239028,Abhinay Madhukar Dakwale,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100661430,Dinesh Deju Poojari,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100482747,Manjiri Shrikant Chavan,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100689595,Sandip Shamrao Bhandwalkar,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100505277,Shalaka Shashikant Roman,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100251331,Pradip Badrinarayan Madane,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100721359,Sanjay Appasaheb Bandgar,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100176079,Vidyadhar Ragho Patil,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100469971,Rahul Suresh Patil,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100140757,Pooja Vitthal Wadje,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100388568,Sachin Govind Tirlotkar,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100748505,Vishnu Ganpat Mhatre,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100847845,Vijay Naikwadi,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100891368,Aparna Arjun Narale,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100731630,Siddhant Anil Dudhane,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100750063,Ravi Bhaskarrao Bamne,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100786933,Deepak Rajaram Jadhav,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100113656,Ashwin Kumar Singh,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100800561,Chirag Sant,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100250625,Raunak Mannan,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100294564,Madhup Mangat,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100283477,Raunak Mammen,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100752162,Gokul Bandi,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100554787,Jiya Chaudry,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100755723,Lakshay Bajwa,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100773107,Jiya Dhingra,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100351207,Indrajit Amble,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100457468,Vritika Kala,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100572484,Rasha Saraf,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100670466,Veer Bose,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100362718,Badal Tripathi,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100205668,Ehsaan Ahluwalia,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100183207,Ivan Setty,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100255583,Madhav Rama,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100867327,Vanya Gala,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100287828,Baiju Kalla,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100488147,Anya Dave,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100225551,Rasha Badal,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100554493,Tiya Aurora,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100769105,Jhanvi Ravel,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100835985,Misha Dara,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100810788,Tara Sastry,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100226983,Mannat Chakrabarti,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100622086,Onkar Mand,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100773831,Mannat Kohli,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100237671,Aayush Varma,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100831608,Yashvi Shere,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100366908,Saanvi Ramachandran,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100730938,Samiha Gola,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100433011,Eshani Sundaram,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100134439,Bhavin Brahmbhatt,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100850151,Ehsaan Chacko,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100353313,Indrans Mangal,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100285832,Himmat Rau,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100753792,Kimaya Ganguly,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100261307,Sara Lall,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100640766,Krish Dutt,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100538519,Rasha Sharaf,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100703837,Tushar Bhattacharyya,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100550541,Ishaan Randhawa,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100650665,Nayantara Sekhon,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100705915,Shlok Agarwal,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100530414,Aarav Sant,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100979379,Ela Sami,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100637957,Bhavin Borde,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100343215,Mishti Varkey,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100297690,Nakul Sharaf,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100706427,Hrishita Ramakrishnan,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100532447,Samaira Hans,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100418451,Kiaan Dua,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100174147,Nakul Acharya,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100120291,Samaira Vaidya,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100592435,Himmat Keer,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100398176,Kanav Jha,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100500347,Oorja Basak,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100926771,Samar Bava,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100773293,Saira Dutt,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100632402,Nishith Sundaram,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100242698,Aayush Arora,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100321357,Anaya Johal,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100845761,Aarush Dugar,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100817100,Suhana Chaudhry,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100860148,Madhup Gokhale,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100798245,Dharmajan Ganesh,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100781711,Vedika Amble,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100231178,Samaira Dugal,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100881388,Suhana Rama,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100180687,Oorja Bedi,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100634637,Onkar Cherian,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100490725,Alia Bhatia,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100203923,Ivan Manda,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100221741,Rohan Bhat,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100173776,Pranay Dara,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100110868,Darshit Sule,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100202976,Jiya Ramaswamy,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100488219,Hridaan Contractor,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100284108,Vivaan Tara,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100569505,Ira Bedi,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100370054,Ishaan Lal,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100269611,Sahil Iyer,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100295620,Advika Ahuja,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100221837,Priyansh Chaudhary,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100101934,Riaan Sibal,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100452092,Aayush Lata,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100575267,Jivin Bains,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100994511,Kiara Bhatti,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100468541,Diya Lanka,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100351538,Madhav Bava,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100112795,Suhana Dhar,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100702470,Aayush Bhatia,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100992372,Anika Dora,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100394175,Zaina Dass,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100899251,Ishaan Doshi,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100865318,Indrans Savant,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100729604,Armaan Manne,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100377690,Zeeshan Brahmbhatt,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100154612,Arnav Rattan,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100771360,Mahika Ravi,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100394071,Adira Kothari,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100616980,Anvi Mand,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100709156,Pranay Jani,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100777178,Jayant Jhaveri,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100147354,Himmat Saxena,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100746331,Aradhya Verma,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100499508,Ela Tata,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100947494,Purab Gole,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100528827,Zoya Bajwa,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100476097,Kimaya Chaudhry,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100670029,Saira Wali,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100142862,Amira Venkataraman,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100970792,Mishti Barad,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100438200,Bhamini Uppal,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100913530,Zara Bassi,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100896659,Amani Trivedi,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100806898,Anvi Sharaf,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100956315,Renee Khalsa,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100131705,Umang Sarin,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100376742,Prisha Jayaraman,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100207688,Tiya Mammen,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100598883,Anahita Mahajan,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100349289,Badal Mangal,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100628120,Lakshit Balasubramanian,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100435074,Amira Gaba,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100778457,Yuvraj  Tak,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100258858,Aarna Rajan,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100864051,Romil Singhal,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100628918,Urvi Koshy,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100304739,Yakshit Chopra,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100481654,Ivan Das,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100681708,Stuvan Yogi,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100551324,Saanvi Zachariah,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100804089,Saira Dhar,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100630283,Kabir Dash,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100916468,Rohan Rao,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100164774,Zeeshan Hegde,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100648175,Nishith Koshy,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100741001,Alia Ramachandran,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100170518,Aaryahi Kapoor,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100272505,Khushi Bahri,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100235767,Tejas Banik,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100342819,Navya Vasa,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100423613,Sara Jain,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100886248,Rati Deep,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100878508,Siya Walla,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100746657,Riaan Kari,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100475527,Anahi Deo,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100686909,Mishti Shah,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100182937,Hansh Bawa,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100393994,Lavanya Srivastava,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100494197,Raunak Butala,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100288792,Shanaya Dani,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100195001,Purab Bedi,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100254279,Ryan Khanna,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100890639,Yuvraj  Mander,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100152352,Badal Johal,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100488524,Pari Maharaj,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100775807,Krish Sem,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100451204,Yasmin Arya,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100596988,Kiaan Jani,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100204903,Romil Dave,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100872683,Eshani Sarin,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100829760,Emir Ramanathan,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100371851,Emir Yogi,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100840811,Samiha Malhotra,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100409697,Gokul Deol,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100379974,Heer Vohra,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100387250,Kavya Saini,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100653079,Nitya Sandhu,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100766319,Jivin Choudhary,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100606303,Taran Luthra,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100673058,Piya Toor,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100761845,Riaan Dayal,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100211726,Jhanvi Sha,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100913172,Riya Saraf,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100433092,Rasha Rajagopal,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100595032,Raunak Shenoy,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100775463,Alisha Deep,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100254968,Nirvaan Kothari,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100806922,Purab Bava,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100640948,Elakshi Verma,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100711377,Raghav Deshmukh,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100179907,Parinaaz Srinivasan,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100568002,Chirag Bose,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100211918,Inaaya  Raja,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100231760,Samar Kade,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100531257,Bhamini Ram,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100825641,Aarush Basak,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100933979,Ahana  Desai,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100703587,Priyansh Badal,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100540066,Tejas Tiwari,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100927241,Yasmin Kalita,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100318230,Oorja Das,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100615894,Aradhya Saha,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100607575,Drishya Aggarwal,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100330540,Charvi Shankar,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100151985,Vaibhav Sharma,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100662507,Krish Kakar,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100898174,Nakul Lal,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100567785,Diya Kadakia,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100583389,Aarav Roy,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100670692,Armaan Chaudhari,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100382783,Ehsaan Dugal,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100753409,Aarav Jayaraman,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100125764,Kismat Bhargava,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100817444,Adira Gara,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100157528,Jayant Varma,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100968163,Misha Bumb,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100536701,Sahil Bal,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100220504,Siya Anne,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100215526,Amira Varghese,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100628029,Jiya Jhaveri,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100121963,Hridaan Mani,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100967077,Drishya Kumer,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100671556,Jayant Madan,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100743077,Saksham Chacko,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100204232,Anahita Ranganathan,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100995068,Gokul Chaudhary,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100169133,Tanya Sidhu,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100532643,Samiha Sandal,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100668467,Rhea Sunder,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100682288,Pari Sathe,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100984347,Darshit Barad,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100695135,Yakshit Dhawan,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100305746,Urvi Chadha,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100801759,Tara Krishna,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100712452,Biju Butala,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100339513,Zoya Banerjee,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100671177,Riya Luthra,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100661581,Tarini Randhawa,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100662739,Anahita Deol,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100223077,Amani Ray,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100664091,Alia Saraf,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100958251,Baiju Rastogi,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100272316,Anahita Verma,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100417627,Madhup Thakkar,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100780087,Adah Bera,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100949031,Nirvi Kanda,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100607399,Nayantara Setty,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100221449,Mishti Raja,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100918539,Advika Singh,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100529784,Kavya Mann,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100666144,Prerak Venkataraman,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100778505,Dhanush Taneja,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100205407,Nishith Rajagopal,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100516561,Saira Krishna,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100817499,Advika Kadakia,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100219165,Sana Vyas,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100392873,Hazel Bava,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100315793,Adira Cherian,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100706209,Tarini Bhakta,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100316461,Drishya Bir,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100555646,Diya Sridhar,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100267606,Aaina Shankar,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100107924,Priyansh Hayre,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100759348,Romil Kunda,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100214376,Indrans Sura,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100808467,Mehul Bhatnagar,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100786250,Amira Gola,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100706341,Adah Sundaram,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100718448,Gokul Venkatesh,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100349834,Dharmajan Chauhan,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100822251,Mehul Gupta,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100539306,Kiaan Kashyap,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100341370,Azad Basak,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100544825,Jivin Bahl,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100505420,Pari Magar,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100279101,Rhea Choudhry,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100486192,Vidur Buch,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100980623,Nayantara Dhar,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100206985,Charvi Ahluwalia,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100929637,Vanya Karnik,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100297188,Faiyaz Lad,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100795958,Urvi Baria,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100731729,Himmat Ramachandran,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100204598,Hansh Chaudhary,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100234875,Samaira Khanna,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100652963,Jivika Saini,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100508016,Ojas Krishna,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100711224,Samiha Golla,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100366320,Alisha Majumdar,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100172436,Misha Bhatti,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100632333,Fateh Chakrabarti,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100253440,Vedika Agrawal,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100286644,Vihaan Sinha,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100252925,Samiha Kaul,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100439307,Shanaya Swamy,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100983864,Pranay Som,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100879708,Shray Bahl,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100190899,Samiha Mahal,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100523739,Purab Halder,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100181361,Umang Bala,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100731392,Bhamini Mangal,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100609167,Rati Dua,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100296769,Gokul Chaudhari,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100728976,Kartik Iyer,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100512869,Hridaan Bhavsar,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100312579,Hridaan Deol,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100232379,Taimur Som,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100476247,Indrans Shan,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100944880,Elakshi Joshi,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100364580,Hrishita Banik,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100319649,Arhaan Soni,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100232013,Jhanvi Bobal,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100339323,Onkar Trivedi,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100126818,Taimur Ram,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100270029,Raghav Jha,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100748967,Vritika Bali,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100697764,Sana Raman,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100668949,Riaan Tata,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100819274,Tiya Sachdeva,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100571006,Nitara Tella,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100332584,Sumer Sood,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100619978,Adira Shukla,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100330007,Sara Krishna,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100272215,Bhamini Lall,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100622059,Devansh Kunda,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100267470,Khushi Manda,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100805887,Indrajit Kaul,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100696112,Nishith Chaudhry,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100845801,Jiya Balakrishnan,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100681105,Yuvaan Anne,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100205268,Krish Shere,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100432022,Samiha Venkatesh,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100267856,Khushi Baria,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100565488,Sumer Shukla,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100675130,Diya Sarin,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100174426,Indrans Din,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100609651,Navya Rattan,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100772367,Stuvan Divan,ST (SCHEDULED TRIBES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100492251,Vivaan Mander,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100132525,Anika Saini,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100250882,Kavya Rao,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100865918,Ryan Jayaraman,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100848231,Zeeshan Dada,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100782115,Ayesha Bhardwaj,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100874962,Damini Bedi,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100514163,Jivika Bath,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100413601,Anvi Mann,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100596567,Sumer Trivedi,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100487765,Faiyaz Karnik,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100945621,Heer Barad,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100612696,Neelofar Srivastava,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100869628,Onkar Gera,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100515296,Kabir Gole,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100513148,Manikya Choudhury,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100450102,Dhanuk Wali,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100329042,Jayan Butala,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100640634,Jayan Doctor,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100146682,Zaina Saran,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100796278,Farhan Kanda,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100189640,Ira Baral,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100434480,Aaryahi Kadakia,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100459527,Hazel Sur,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100212243,Romil Sekhon,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100176922,Seher Shukla,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100710995,Jayant Krishnan,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100751772,Anahita Kaul,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100772999,Myra Bhavsar,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100755248,Neysa Kanda,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100268487,Miraan Andra,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100962200,Nitya Arya,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100344447,Dhruv Sharma,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100288040,Stuvan Lalla,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100223642,Ivana Bail,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100884026,Drishya Bumb,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100322722,Hazel Bala,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100765335,Shray Vohra,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100858480,Ira Sheth,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100313597,Ivana Dalal,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100973761,Akarsh Aggarwal,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100836874,Biju Saxena,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100654791,Divij Kumar,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100113006,Abram Bahl,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100480737,Reyansh Sant,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100184032,Taran Joshi,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100812524,Shamik Doctor,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100782502,Lakshit Sawhney,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100117671,Dhanuk Ranganathan,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100641482,Pihu Gaba,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100611751,Nayantara Sehgal,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100152116,Azad Swamy,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100760683,Advika Behl,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100411020,Ela Chopra,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100261141,Saanvi Dani,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100310037,Saanvi Kapadia,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100146886,Kiaan Mangal,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100627345,Navya Wali,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100138349,Tiya Verma,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100554918,Renee Som,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100574713,Inaaya  Ram,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100165179,Pari Garde,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100301818,Ivana Amble,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100802153,Vaibhav Choudhry,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100717120,Anaya Kurian,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100206401,Gokul Deo,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100295713,Riya Rajan,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100866671,Siya Suresh,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100950139,Tiya Singh,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100994790,Samarth Sahota,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100632377,Miraan Dey,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100314774,Emir Jani,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100706845,Jiya Shenoy,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100859778,Aayush Rama,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100174450,Alisha Tripathi,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100773484,Hiran Saini,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100371378,Kabir Sankar,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100188853,Samaira Gade,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100950331,Samar Soman,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100194283,Nirvaan Chakraborty,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100317042,Nitya Mander,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100700851,Kabir Ratti,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100539188,Nakul Balay,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100775742,Aaina Tara,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100913193,Rasha Srivastava,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100916360,Dharmajan Vora,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100888487,Kismat Bava,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100250182,Aradhya Kota,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100878457,Anahita Sibal,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100774677,Fateh Agrawal,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100704360,Krish Kapadia,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100463446,Khushi Rout,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100146858,Rhea Sama,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100626977,Jayan Sem,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100692900,Vritika Tella,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100627470,Kismat Mall,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100297248,Divit Dhillon,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100235640,Mamooty Johal,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100606473,Nitara Kaur,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100111724,Jivika Banerjee,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100760346,Raghav Lad,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100574334,Charvi Dhar,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100742423,Zara Suresh,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100917916,Jayesh Goswami,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100931305,Kanav Chanda,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100694257,Azad Kanda,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100236720,Reyansh Balasubramanian,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100609324,Taimur Ratti,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100717620,Mehul Sankar,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100622470,Anaya Bhatt,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100666372,Heer Savant,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100399871,Vritika Toor,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100428065,Shlok Kapoor,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100437974,Ranbir Soni,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100919801,Rohan Edwin,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100858754,Manikya Shah,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100372007,Aaryahi Bhatti,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100901868,Bhavin Rajan,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100298370,Umang Saini,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100684857,Jiya Kuruvilla,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100753940,Aayush Gala,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100960154,Kanav Sarin,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100724657,Ranbir Setty,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100845467,Reyansh Viswanathan,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100364257,Mishti Dass,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100112710,Amira Dass,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100551856,Chirag Swaminathan,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100314572,Rania Raj,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100348912,Stuvan Bala,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100571781,Inaaya  Arya,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100150000,Riaan Boase,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100760629,Reyansh Barad,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100418947,Yakshit Balan,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100502056,Gokul Choudhury,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100335793,Ranbir Varghese,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100758371,Shanaya Luthra,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100586005,Ranbir Rout,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100983127,Riya Bath,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100671581,Kismat Bajwa,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100760065,Shaan Sekhon,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100993509,Jhanvi Rana,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100692306,Armaan Tank,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100643237,Jiya Seshadri,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100662626,Ranbir Chander,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100550948,Amani Basu,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100366929,Seher Bava,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100163336,Pranay Dyal,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100174765,Darshit Char,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100871514,Armaan Bakshi,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100431776,Farhan Sangha,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100676496,Jhanvi Kashyap,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100413060,Mishti Dhingra,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100962916,Anvi Kunda,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100158053,Arhaan Swamy,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100152876,Ishaan Karnik,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100338697,Aarush Brahmbhatt,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100220298,Devansh Sahni,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100599468,Gokul Loyal,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100134999,Purab Zacharia,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100584192,Shayak Ratti,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100517532,Dishani Bala,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100204099,Riya Bumb,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100518695,Madhup Raja,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100763154,Kaira Arora,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100203118,Anahita Kurian,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100710867,Damini Dasgupta,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100704194,Ira Shah,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100593310,Prerak Sahni,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100441034,Sahil Tara,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100606186,Shayak Rattan,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100545960,Hansh Goel,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100825020,Dharmajan Venkataraman,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100555623,Tara Baral,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100223646,Shamik Tak,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100517778,Ayesha Kothari,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100810083,Amani Dhar,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100102891,Ayesha Mann,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100391188,Piya Lanka,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100611687,Baiju Joshi,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100639874,Vihaan Shan,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100931221,Divit Sachdev,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100454346,Badal Jaggi,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100908121,Kismat Dutta,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100729444,Jayan Srinivasan,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100248948,Dhruv Uppal,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100256462,Hansh Issac,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100310632,Sana Walla,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100797987,Prisha Jaggi,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100458694,Hazel Upadhyay,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100574199,Kiaan Tak,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100605264,Vidur Basak,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100261327,Kartik Hora,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100976705,Jayan Majumdar,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100208315,Mishti Wadhwa,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100110585,Zoya Saini,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100389889,Sana Hayre,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100625266,Oorja Kaul,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100357473,Hiran Shenoy,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100845338,Azad Varkey,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100596758,Navya Agarwal,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100610112,Anaya Sankar,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100808154,Vaibhav Tailor,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100285248,Siya Goel,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100611713,Indrajit Thaker,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100168000,Advik Mani,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100824049,Ehsaan Dhar,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100526863,Adira Sheth,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100511035,Dhruv Viswanathan,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100606031,Bhavin Andra,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100969314,Zain Joshi,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100247198,Ishita Talwar,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100575479,Yashvi Acharya,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100170068,Himmat Dyal,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100685769,Zoya Madan,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100365647,Lavanya Malhotra,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100732497,Nirvi Wadhwa,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100128065,Heer Chawla,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100981602,Vardaniya Mandal,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100820647,Drishya Sahota,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100724978,Eshani Sachar,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100371222,Advika Saha,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100402996,Aradhya Batra,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100424126,Kaira Ahuja,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100366856,Nehmat Srivastava,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100255163,Armaan Sankaran,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100119282,Riaan Seshadri,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100920573,Emir Chacko,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100653400,Madhav Suri,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100213164,Taimur Gupta,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100613629,Adira Ghosh,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100931096,Kiaan Char,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100501867,Rhea Divan,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100347212,Romil Shah,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100525082,Saksham Batra,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100809935,Lagan Ramachandran,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100681303,Shray Zacharia,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100986990,Ela Dugar,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100247998,Umang Yohannan,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100138752,Renee Cheema,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100146185,Advik Dara,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100157726,Bhamini Gera,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100728524,Pihu Varghese,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100742620,Misha Malhotra,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100698092,Dhanush Saxena,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100515951,Rhea Swamy,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100726176,Anahita Singhal,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100791976,Oorja Cherian,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100761561,Kashvi Talwar,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100593714,Bhavin Tak,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100164674,Gokul Ramaswamy,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100100623,Uthkarsh Sagar,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100758310,Devansh Bir,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100418607,Riya Sampath,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100141187,Shanaya Tella,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100379903,Jayan Yohannan,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100336292,Anya Warrior,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100983727,Indrajit Chana,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100426128,Rohan Majumdar,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100584951,Hiran Gole,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100543818,Ishaan Rao,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100184246,Samaira Chana,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100937142,Tushar Manne,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100303051,Indrans Wali,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100116065,Lagan Wason,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100602728,Saksham Walia,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100311843,Shamik Chhabra,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100915684,Himmat Kade,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100885572,Neysa Wable,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100823477,Divij Luthra,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100197319,Gokul Dhingra,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100534337,Navya Dayal,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100213038,Gokul Konda,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100650015,Pranay Roy,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100895860,Anahi Zacharia,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100423143,Samarth Mahajan,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100197052,Saira Chopra,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100728750,Divyansh Bali,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100934991,Taimur Rana,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100146846,Adah Sankaran,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100539590,Kiara Dua,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100175768,Renee Sachdeva,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100483633,Ishita Ram,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100793051,Anaya Bali,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100721551,Mannat Ramesh,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100296963,Mamooty Balasubramanian,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100279620,Anay Dugar,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100246912,Miraya Sibal,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100193338,Armaan Soman,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100751146,Mohanlal Barman,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100816978,Tiya Salvi,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100347731,Ira Kapoor,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100818954,Azad Swaminathan,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100238422,Baiju Ravi,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100662282,Stuvan Luthra,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100698117,Ishita Virk,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100354101,Myra Borde,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100597929,Suhana Babu,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100328570,Ira Saraf,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100460713,Kanav Chadha,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100557226,Aarav Mani,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100343523,Romil Sani,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100157492,Shamik Savant,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100383210,Tushar Lata,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100926826,Gatik Solanki,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100437026,Mahika Dhawan,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100413300,Jhanvi Deol,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100978902,Aarush Chaudry,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100537002,Taimur Sagar,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100341582,Myra Ramakrishnan,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100778256,Shaan Loke,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100251197,Kavya Sani,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100535571,Hiran Chad,ST (SCHEDULED TRIBES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100597112,Krish Taneja,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100429384,Ahana  Thakur,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100298021,Dishani Ratti,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100314583,Sara Dhillon,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100190161,Aarna Saha,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100942567,Hridaan Sehgal,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100836027,Kimaya Khare,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100137312,Urvi Sandal,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100701478,Mahika Hari,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100201863,Ehsaan Goswami,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100188539,Divit Yogi,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100590851,Prerak Bawa,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100404835,Tejas Sawhney,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100283724,Manikya Jain,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100900155,Kaira Mallick,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100506428,Anahita Bansal,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100370748,Reyansh Sanghvi,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100866706,Anahita Khalsa,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100910576,Alia Bawa,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100190308,Sumer Hegde,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100396401,Sahil Kamdar,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100682602,Divit Kulkarni,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100600180,Alisha Dhingra,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100570034,Neysa Dora,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100592717,Kiara Sane,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100492098,Hunar Chacko,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100645920,Misha Ganesan,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100441583,Prerak Bhandari,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100772550,Heer Khalsa,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100375306,Siya Krishnamurthy,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100537489,Dharmajan Chaudhari,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100188319,Miraya Mammen,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100536734,Shayak Dada,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100175253,Rhea Wagle,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100289551,Ojas Chacko,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100509370,Jivika Bhagat,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100929469,Darshit Kapoor,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100198518,Abram Saraf,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100389116,Neysa Mangat,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100548859,Mehul Jain,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100299724,Priyansh Chandran,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100633525,Yashvi Kapoor,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100227097,Renee Sagar,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100208219,Gatik Devan,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100764398,Bhavin Saran,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100751739,Divyansh Gala,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100868357,Eva Srinivasan,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100819464,Eshani Borra,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100504455,Saira Varkey,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100622789,Damini Handa,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100130671,Divij Balay,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100603732,Badal Aggarwal,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100234961,Amira Sekhon,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100225118,Manjari Bhagat,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100471926,Darshit Krish,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100738823,Kimaya Uppal,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100644141,Kanav Soman,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100166499,Mishti Sachdeva,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100963267,Tiya Kanda,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100521588,Shray Raju,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100784563,Rati Chaudry,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100766688,Kiaan Swaminathan,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100669409,Eshani Talwar,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100330661,Pihu Gokhale,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100457652,Hridaan Seth,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100685176,Jivin Badal,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100803386,Eva Kuruvilla,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100501605,Krish Trivedi,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100667982,Misha Kant,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100537746,Sahil Boase,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100853806,Faiyaz Sinha,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100218860,Indrans Bhat,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100465251,Nishith Chana,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100822264,Vardaniya Kalla,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100451175,Nishith Badami,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100183592,Yasmin Kulkarni,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100188049,Romil Varkey,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100596315,Saira Lall,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100977050,Dhanuk Sekhon,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100420566,Onkar Subramaniam,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100931008,Hansh Ramachandran,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100575497,Bhamini Balay,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100126493,Heer Chandra,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100706036,Pihu Mahajan,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100730130,Arhaan Goel,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100442435,Bhavin Atwal,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100457604,Farhan Savant,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100601503,Jhanvi Sundaram,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100355826,Zain Rama,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100975309,Sumer Apte,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100754812,Vedika Gaba,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100509313,Samaira Balay,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100439500,Kimaya Shukla,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100760984,Anika Sampath,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100435183,Badal Kadakia,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100911386,Gatik Gade,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100402825,Ela Banik,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100311775,Ivan Kakar,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100761762,Piya Arora,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100887051,Tejas Mahal,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100602329,Ivan Vig,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100255396,Advika Krishna,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100303328,Vihaan Singh,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100436371,Adah Din,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100853338,Ritvik Lanka,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100411462,Amani Aurora,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100150865,Prisha Uppal,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100607659,Tejas Hari,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100843420,Gatik Rana,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100100904,Jiya Mane,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100423814,Nitara Andra,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100270434,Anay Kapadia,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100695116,Anvi Varghese,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100431262,Reyansh Loyal,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100620739,Lagan Chauhan,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100383809,Ahana  Kade,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100915874,Azad Venkataraman,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100286431,Anay Bansal,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100498791,Ehsaan Gupta,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100798176,Priyansh Kara,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100272048,Nishith Saha,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100255557,Aaryahi Rajagopalan,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100771183,Hridaan Kashyap,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100269615,Abram Doctor,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100484242,Mishti Lanka,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100587923,Advika Shenoy,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100694414,Seher Sahota,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100435078,Romil Guha,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100121587,Aarush Sibal,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100951006,Mannat Vasa,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100689920,Piya Ratti,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100885951,Kanav Thaman,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100786877,Zoya Krishna,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100847865,Lagan Chokshi,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100269131,Amira Varughese,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100809567,Rati Bhatti,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100310868,Zoya Sant,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100571136,Khushi Tailor,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100925070,Ryan Dada,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100191473,Shaan Sant,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100480158,Aaina Vasa,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100291923,Gatik Dara,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100459700,Jiya Bora,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100483994,Charvi Kara,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100284237,Mahika Sarma,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100562885,Ehsaan Vig,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100413412,Riaan Atwal,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100659807,Mannat Barad,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100958019,Heer Srinivas,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100662695,Ryan Guha,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100707377,Aarush Dugal,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100111160,Tejas Chokshi,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100363558,Piya Rastogi,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100917850,Nehmat Wagle,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100798835,Shaan Barman,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100145029,Keya Ahuja,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100849892,Kismat Balay,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100955354,Nishith Issac,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100988360,Khushi Reddy,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100259358,Vritika Sarma,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100746510,Miraan Kala,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100264986,Diya Joshi,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100401978,Kashvi Tiwari,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100723436,Advika Wagle,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100327866,Nakul Jhaveri,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100914227,Piya Sinha,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100765516,Zeeshan Amble,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100448781,Charvi Mani,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100155679,Ehsaan Bose,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100816847,Hiran Sagar,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100425573,Vritika Garde,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100920992,Umang Mall,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100208515,Dharmajan Varty,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100746367,Hunar Basu,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100890987,Charvi Mahajan,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100189525,Riaan Bhatnagar,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100356653,Shalv Seshadri,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100590162,Nirvi Tandon,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100722103,Dhruv Dyal,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100943729,Alisha Aggarwal,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100949017,Jayant Ratta,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100201117,Sana Khurana,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100718973,Madhup Kashyap,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100124591,Anika Kota,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100993605,Fateh Gulati,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100903219,Zain Dhar,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100786462,Vaibhav Borra,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100943200,Chirag Kakar,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100247428,Madhav Zacharia,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100688638,Piya Ravel,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100182458,Vritika Borra,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100217103,Badal Chhabra,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2.0,Lig,322,17,46.7,high,bin1,near,14503.105590062112,expensive,1,58,standard
+'240100124329,Dishani Ramakrishnan,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100647370,Kismat Ram,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100857701,Ryan Yogi,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100968833,Samarth Karan,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100546701,Sara Dubey,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100654161,Renee Mahal,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100862816,Pihu Soman,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,Lig A,398,4,34.2,low,bin2,near,8592.964824120605,affordable,1,180,popular
+'240100157246,Jivika Rastogi,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100328305,Indrajit Bala,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular
+'240100708474,Saanvi Gera,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100787123,Hunar Sethi,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,62,standard
+'240100162518,Devansh Krish,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100728482,Charvi Suri,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,Lig,322,2,45.1,medium,bin1,near,14006.211180124224,expensive,1,65,popular
+'240100525575,Tanya Lall,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8.0,Ews,322,25,26.1,low,bin1,far,8105.590062111802,affordable,1,65,popular
+'240100824534,Divit Tripathi,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,Lig,322,2,48.3,high,bin1,near,15000.0,expensive,1,60,standard
+'240100789514,Aayush Sheth,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1.0,Lig,322,11,41.9,medium,bin1,near,13012.422360248447,expensive,1,64,standard
+'240100488442,Ivana Keer,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,Lig B,540,17,97.2,high,bin2,near,18000.0,expensive,1,180,popular
+'240100838488,Arhaan Shere,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,Lig,322,15,74.1,high,bin1,near,23012.422360248445,expensive,1,180,popular
+'240100575002,Indranil Karnik,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5.0,Ews,322,10,48.3,high,bin1,moderate,15000.0,expensive,1,64,standard
+'240100334025,Lakshay Mand,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2.0,Lig,322,19,40.3,medium,bin1,near,12515.527950310558,affordable,1,59,standard
+'240100319449,Amit Kumar Patil,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,Ews,322,8,41.9,medium,bin1,moderate,13012.422360248447,expensive,1,64,standard
+'240100395616,Sneha Laxman Naik,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5.0,Lig B,540,4,46.4,medium,bin2,moderate,8592.592592592593,affordable,1,64,standard
+'240100891343,Sachin Dnyaneshwar Gharat,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2.0,Ews,322,3,38.6,low,bin1,near,11987.577639751553,affordable,1,67,popular
+'240100109036,Swati Vishwanath Mane,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3.0,Ews,322,43,31.9,low,bin1,moderate,9906.832298136645,affordable,1,64,standard
+'240100891978,Prasad Ajay Sawant,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6.0,Ews,322,11,25.1,low,bin1,far,7795.031055900621,affordable,1,65,popular

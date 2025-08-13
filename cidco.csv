@@ -1,0 +1,1002 @@
+application_ID,applicant_name,scheme_name,category,Location,RERA_Number,Nearest_Railway_Station,Distance_from_Railway_Station_km,Type,Carpet_Area_sqft,No_of_Towers,Price_lakhs
+'240100828416,Sheetal Shamrao Patil,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100139779,Smital Shubham Otari,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100855566,Amol Nana Barkade,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100960014,Saurabh Devidas Palve,My Preferred CIDCO HOME,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100640019,Amit Laxman Dhaigude,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100855060,Krushna Muktaba Algat,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100365085,Shweta Shamrao Patil,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100409122,Prasad Parshuram Chile,My Preferred CIDCO HOME,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100480804,Niyaj Bashir Shikalgar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100391205,Rajesh Vitthal Barkade,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100464424,Abhishek Uttam Labde,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100358953,Pandurang Yashawant Anuse,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100340011,Rajan Vishwanath Kelaskar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100970802,Nitin Devram Ghuge,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100886322,Minal Sachin Gite,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100528439,Haribhau Karbhari Palwe,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100387127,Rajendra Balu Mane,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100359484,Vishal Gorksha Shirsat,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100311869,Vijay Shankar Bandgar,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100303171,Tanaji Kisan Yamgar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100541780,Kamlesh Shrirang Hajare,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100103511,Neelam Satish Malve,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100723546,Snehal Balu Hingade,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100358493,Dhanashree Pravin Ingale,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100866910,Sejal Santosh Sawant,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100110178,Sarjerao Dinkar Javale,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100337009,Jayshree Suresh Ravariya,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100417912,Vijay Mahadev Ghamari,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100517753,Jabez Blessyn Mangalam,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100231036,Snehal Prabhakar Gurav,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100720509,Tushar Shivaji Panmand,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100102526,Prakash Dhondiram Bhagat,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100249471,Unde Mukta Namdeo,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100734336,Hemant Sanjay Khalate,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100150147,Sandesh Ramchandra Jangam,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100595588,Sanjay Ramchandra Sakpal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100946311,Dattatray Baban Kesare,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100614024,Prasad Chandrakant Shintre,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100429707,Vanita Eknath Sarolkar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100722064,Rahul Ramesh Mutta,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100727700,Meghana Dnyaneshwar Kate,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100318105,Sagar Anil Shinde,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100795812,Uttam Prkash Kasurde,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100271525,Hrushikesh Sanjay Tarade,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100363689,Rupali Hariprasad Shetty,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100943273,Sarvesh Sanjay Mukadam,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100612009,Gore Dattatraya Jotiram,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100650927,Aishwarya Sudhir Shetty,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100573105,Kirankumar Maruti Sanas,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100154802,Suraj Sunil Singh,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100466103,Maruti Shankar Murkar,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100940727,Shifa Shaikh,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100263357,Santosh Rajaram Parab,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100622785,Rahul Ankush Gavali,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100857282,Harshad Narendra Dandekar,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100325320,Darshana Vaibhav Shinde,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100177358,Mukesh Sakaram Choudhary,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100507602,Rakesh Rajaram Khair,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100385747,Abhishek Surendra Tiwari,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100885973,Annasaheb Atmaram Thorat,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100964309,Sandeep Balkrishna Ghagare,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100626391,Jayesh Vijay Patil,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100271575,Amit Anant Mhatre,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100395486,Chitrarekha Sagar Ghag,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100653022,Nikhil Suryakant Sukale,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100644837,Anita Mahesh Ankat,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100659174,Shreya Prashanth Barde,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100302825,Mourya Sonu Lallan,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100995564,Pooja Digambar Navale,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100281326,Nitesh Sahadev Hodabe,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100446191,Santoshi Shashikant Kadam,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100167151,Aniket Nivrutti Kokate,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100861436,Jay Ashok Ghayar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100854783,Ashish Babulal Agrawal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100811778,Jagadish Kisan Hande,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100887555,Jayashree Vijay Kadam,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100604418,Keshav Krishna Pitale,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100841990,Jay Rohidas Mumbaikar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100883468,Atul Kantilal Ligade,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100949011,Snehal Prashant Nikam,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100426780,Khushboo Tushar Aher,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100883492,Dhananjay Janardhan Jamdar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100688421,Nitin Narayan Patil,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100915237,Tanmay Harishchandra Patil,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100177959,Ganpati Ananda Kadam,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100808746,Aarvi Ajinkya Ghag,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100148780,Namita Harshal Hande,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100225591,Om Singh Verma,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100631106,Poonam Ankit Shinde,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100515907,Abhishek Datta Vetkoli,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100279368,Akshay Sayaji Yadav,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100500047,Somanath Ajinath Pakhare,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100249681,Anant Sakharam Malap,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100845148,Satish Kundlik Shelar,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100988520,Tara Dilip Korhale,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100692591,Vidit Ganesh Jain,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100258416,Rehana Ramjan Mulani,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100741747,Niranjan Maruti Patankar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100219509,Poonam Sambhaji Yadav,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100616312,Purva Vilas Utekar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100160639,Chandrakant Vasant Phatak,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100153985,Kiran Shankar Pawar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100809345,Parameshwaram Chinnaiah Vangari,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100118659,Naresh Balkrushan Jamanu,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100423300,Lekha Dnyaneshwar Bandal,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100446341,Rajnikant Mahadev Bhagat,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100662917,Vanita Laxman Mane,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100330119,Vrushali Rahul Jadhav,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100982921,Dipika Shrungar Phadtare,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100335242,Ram Ishwor Chinde,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100403856,Sushant Prabhakar Gujar,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100504209,Soniya Gurudev Magdum,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100212371,Dakshata Vasant Shinde,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100383382,Sandip Shankar More,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100682907,Reshma Sunil Musale,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100495005,Poonam Pandharinath Gunjal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100968606,Siddhi Shantaram Dhanawade,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100327583,Amit Ravikant Girkar,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100758178,Prashant Dilip Gole,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100720292,Dattatray Shamrao Bagal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100585128,Shubham Raju Shinde,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100587690,Rahul Ravindrakumar Dahale,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100933805,Santaji Popat Jadhav,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100239028,Abhinay Madhukar Dakwale,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100661430,Dinesh Deju Poojari,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100482747,Manjiri Shrikant Chavan,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100689595,Sandip Shamrao Bhandwalkar,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100505277,Shalaka Shashikant Roman,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100251331,Pradip Badrinarayan Madane,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100721359,Sanjay Appasaheb Bandgar,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100176079,Vidyadhar Ragho Patil,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100469971,Rahul Suresh Patil,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100140757,Pooja Vitthal Wadje,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100388568,Sachin Govind Tirlotkar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100748505,Vishnu Ganpat Mhatre,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100847845,Vijay Naikwadi,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100891368,Aparna Arjun Narale,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100731630,Siddhant Anil Dudhane,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100750063,Ravi Bhaskarrao Bamne,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100786933,Deepak Rajaram Jadhav,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100113656,Ashwin Kumar Singh,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100800561,Chirag Sant,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100250625,Raunak Mannan,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100294564,Madhup Mangat,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100283477,Raunak Mammen,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100752162,Gokul Bandi,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100554787,Jiya Chaudry,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100755723,Lakshay Bajwa,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100773107,Jiya Dhingra,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100351207,Indrajit Amble,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100457468,Vritika Kala,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100572484,Rasha Saraf,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100670466,Veer Bose,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100362718,Badal Tripathi,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100205668,Ehsaan Ahluwalia,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100183207,Ivan Setty,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100255583,Madhav Rama,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100867327,Vanya Gala,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100287828,Baiju Kalla,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100488147,Anya Dave,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100225551,Rasha Badal,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100554493,Tiya Aurora,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100769105,Jhanvi Ravel,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100835985,Misha Dara,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100810788,Tara Sastry,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100226983,Mannat Chakrabarti,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100622086,Onkar Mand,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100773831,Mannat Kohli,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100237671,Aayush Varma,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100831608,Yashvi Shere,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100366908,Saanvi Ramachandran,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100730938,Samiha Gola,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100433011,Eshani Sundaram,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100134439,Bhavin Brahmbhatt,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100850151,Ehsaan Chacko,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100353313,Indrans Mangal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100285832,Himmat Rau,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100753792,Kimaya Ganguly,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100261307,Sara Lall,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100640766,Krish Dutt,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100538519,Rasha Sharaf,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100703837,Tushar Bhattacharyya,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100550541,Ishaan Randhawa,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100650665,Nayantara Sekhon,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100705915,Shlok Agarwal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100530414,Aarav Sant,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100979379,Ela Sami,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100637957,Bhavin Borde,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100343215,Mishti Varkey,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100297690,Nakul Sharaf,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100706427,Hrishita Ramakrishnan,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100532447,Samaira Hans,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100418451,Kiaan Dua,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100174147,Nakul Acharya,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100120291,Samaira Vaidya,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100592435,Himmat Keer,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100398176,Kanav Jha,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100500347,Oorja Basak,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100926771,Samar Bava,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100773293,Saira Dutt,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100632402,Nishith Sundaram,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100242698,Aayush Arora,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100321357,Anaya Johal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100845761,Aarush Dugar,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100817100,Suhana Chaudhry,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100860148,Madhup Gokhale,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100798245,Dharmajan Ganesh,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100781711,Vedika Amble,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100231178,Samaira Dugal,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100881388,Suhana Rama,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100180687,Oorja Bedi,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100634637,Onkar Cherian,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100490725,Alia Bhatia,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100203923,Ivan Manda,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100221741,Rohan Bhat,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100173776,Pranay Dara,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100110868,Darshit Sule,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100202976,Jiya Ramaswamy,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100488219,Hridaan Contractor,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100284108,Vivaan Tara,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100569505,Ira Bedi,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100370054,Ishaan Lal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100269611,Sahil Iyer,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100295620,Advika Ahuja,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100221837,Priyansh Chaudhary,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100101934,Riaan Sibal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100452092,Aayush Lata,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100575267,Jivin Bains,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100994511,Kiara Bhatti,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100468541,Diya Lanka,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100351538,Madhav Bava,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100112795,Suhana Dhar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100702470,Aayush Bhatia,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100992372,Anika Dora,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100394175,Zaina Dass,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100899251,Ishaan Doshi,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100865318,Indrans Savant,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100729604,Armaan Manne,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100377690,Zeeshan Brahmbhatt,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100154612,Arnav Rattan,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100771360,Mahika Ravi,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100394071,Adira Kothari,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100616980,Anvi Mand,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100709156,Pranay Jani,My Preferred CIDCO HOME,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100777178,Jayant Jhaveri,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100147354,Himmat Saxena,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100746331,Aradhya Verma,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100499508,Ela Tata,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100947494,Purab Gole,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100528827,Zoya Bajwa,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100476097,Kimaya Chaudhry,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100670029,Saira Wali,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100142862,Amira Venkataraman,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100970792,Mishti Barad,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100438200,Bhamini Uppal,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100913530,Zara Bassi,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100896659,Amani Trivedi,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100806898,Anvi Sharaf,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100956315,Renee Khalsa,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100131705,Umang Sarin,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100376742,Prisha Jayaraman,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100207688,Tiya Mammen,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100598883,Anahita Mahajan,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100349289,Badal Mangal,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100628120,Lakshit Balasubramanian,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100435074,Amira Gaba,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100778457,Yuvraj  Tak,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100258858,Aarna Rajan,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100864051,Romil Singhal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100628918,Urvi Koshy,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100304739,Yakshit Chopra,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100481654,Ivan Das,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100681708,Stuvan Yogi,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100551324,Saanvi Zachariah,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100804089,Saira Dhar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100630283,Kabir Dash,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100916468,Rohan Rao,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100164774,Zeeshan Hegde,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100648175,Nishith Koshy,My Preferred CIDCO HOME,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100741001,Alia Ramachandran,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100170518,Aaryahi Kapoor,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100272505,Khushi Bahri,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100235767,Tejas Banik,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100342819,Navya Vasa,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100423613,Sara Jain,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100886248,Rati Deep,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100878508,Siya Walla,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100746657,Riaan Kari,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100475527,Anahi Deo,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100686909,Mishti Shah,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100182937,Hansh Bawa,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100393994,Lavanya Srivastava,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100494197,Raunak Butala,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100288792,Shanaya Dani,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100195001,Purab Bedi,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100254279,Ryan Khanna,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100890639,Yuvraj  Mander,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100152352,Badal Johal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100488524,Pari Maharaj,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100775807,Krish Sem,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100451204,Yasmin Arya,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100596988,Kiaan Jani,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100204903,Romil Dave,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100872683,Eshani Sarin,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100829760,Emir Ramanathan,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100371851,Emir Yogi,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100840811,Samiha Malhotra,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100409697,Gokul Deol,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100379974,Heer Vohra,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100387250,Kavya Saini,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100653079,Nitya Sandhu,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100766319,Jivin Choudhary,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100606303,Taran Luthra,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100673058,Piya Toor,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100761845,Riaan Dayal,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100211726,Jhanvi Sha,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100913172,Riya Saraf,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100433092,Rasha Rajagopal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100595032,Raunak Shenoy,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100775463,Alisha Deep,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100254968,Nirvaan Kothari,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100806922,Purab Bava,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100640948,Elakshi Verma,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100711377,Raghav Deshmukh,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100179907,Parinaaz Srinivasan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100568002,Chirag Bose,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100211918,Inaaya  Raja,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100231760,Samar Kade,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100531257,Bhamini Ram,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100825641,Aarush Basak,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100933979,Ahana  Desai,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100703587,Priyansh Badal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100540066,Tejas Tiwari,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100927241,Yasmin Kalita,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100318230,Oorja Das,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100615894,Aradhya Saha,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100607575,Drishya Aggarwal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100330540,Charvi Shankar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100151985,Vaibhav Sharma,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100662507,Krish Kakar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100898174,Nakul Lal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100567785,Diya Kadakia,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100583389,Aarav Roy,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100670692,Armaan Chaudhari,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100382783,Ehsaan Dugal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100753409,Aarav Jayaraman,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100125764,Kismat Bhargava,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100817444,Adira Gara,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100157528,Jayant Varma,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100968163,Misha Bumb,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100536701,Sahil Bal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100220504,Siya Anne,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100215526,Amira Varghese,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100628029,Jiya Jhaveri,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100121963,Hridaan Mani,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100967077,Drishya Kumer,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100671556,Jayant Madan,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100743077,Saksham Chacko,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100204232,Anahita Ranganathan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100995068,Gokul Chaudhary,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100169133,Tanya Sidhu,My Preferred CIDCO HOME,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100532643,Samiha Sandal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100668467,Rhea Sunder,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100682288,Pari Sathe,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100984347,Darshit Barad,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100695135,Yakshit Dhawan,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100305746,Urvi Chadha,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100801759,Tara Krishna,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100712452,Biju Butala,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100339513,Zoya Banerjee,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100671177,Riya Luthra,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100661581,Tarini Randhawa,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100662739,Anahita Deol,My Preferred CIDCO HOME,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100223077,Amani Ray,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100664091,Alia Saraf,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100958251,Baiju Rastogi,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100272316,Anahita Verma,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100417627,Madhup Thakkar,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100780087,Adah Bera,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100949031,Nirvi Kanda,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100607399,Nayantara Setty,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100221449,Mishti Raja,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100918539,Advika Singh,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100529784,Kavya Mann,My Preferred CIDCO HOME,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100666144,Prerak Venkataraman,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100778505,Dhanush Taneja,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100205407,Nishith Rajagopal,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100516561,Saira Krishna,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100817499,Advika Kadakia,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100219165,Sana Vyas,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100392873,Hazel Bava,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100315793,Adira Cherian,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100706209,Tarini Bhakta,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100316461,Drishya Bir,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100555646,Diya Sridhar,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100267606,Aaina Shankar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100107924,Priyansh Hayre,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100759348,Romil Kunda,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100214376,Indrans Sura,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100808467,Mehul Bhatnagar,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100786250,Amira Gola,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100706341,Adah Sundaram,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100718448,Gokul Venkatesh,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100349834,Dharmajan Chauhan,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100822251,Mehul Gupta,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100539306,Kiaan Kashyap,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100341370,Azad Basak,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100544825,Jivin Bahl,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100505420,Pari Magar,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100279101,Rhea Choudhry,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100486192,Vidur Buch,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100980623,Nayantara Dhar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100206985,Charvi Ahluwalia,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100929637,Vanya Karnik,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100297188,Faiyaz Lad,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100795958,Urvi Baria,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100731729,Himmat Ramachandran,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100204598,Hansh Chaudhary,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100234875,Samaira Khanna,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100652963,Jivika Saini,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100508016,Ojas Krishna,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100711224,Samiha Golla,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100366320,Alisha Majumdar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100172436,Misha Bhatti,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100632333,Fateh Chakrabarti,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100253440,Vedika Agrawal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100286644,Vihaan Sinha,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100252925,Samiha Kaul,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100439307,Shanaya Swamy,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100983864,Pranay Som,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100879708,Shray Bahl,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100190899,Samiha Mahal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100523739,Purab Halder,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100181361,Umang Bala,My Preferred CIDCO HOME,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100731392,Bhamini Mangal,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100609167,Rati Dua,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100296769,Gokul Chaudhari,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100728976,Kartik Iyer,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100512869,Hridaan Bhavsar,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100312579,Hridaan Deol,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100232379,Taimur Som,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100476247,Indrans Shan,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100944880,Elakshi Joshi,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100364580,Hrishita Banik,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100319649,Arhaan Soni,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100232013,Jhanvi Bobal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100339323,Onkar Trivedi,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100126818,Taimur Ram,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100270029,Raghav Jha,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100748967,Vritika Bali,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100697764,Sana Raman,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100668949,Riaan Tata,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100819274,Tiya Sachdeva,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100571006,Nitara Tella,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100332584,Sumer Sood,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100619978,Adira Shukla,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100330007,Sara Krishna,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100272215,Bhamini Lall,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100622059,Devansh Kunda,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100267470,Khushi Manda,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100805887,Indrajit Kaul,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100696112,Nishith Chaudhry,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100845801,Jiya Balakrishnan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100681105,Yuvaan Anne,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100205268,Krish Shere,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100432022,Samiha Venkatesh,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100267856,Khushi Baria,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100565488,Sumer Shukla,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100675130,Diya Sarin,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100174426,Indrans Din,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100609651,Navya Rattan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100772367,Stuvan Divan,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100492251,Vivaan Mander,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100132525,Anika Saini,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100250882,Kavya Rao,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100865918,Ryan Jayaraman,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100848231,Zeeshan Dada,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100782115,Ayesha Bhardwaj,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100874962,Damini Bedi,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100514163,Jivika Bath,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100413601,Anvi Mann,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100596567,Sumer Trivedi,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100487765,Faiyaz Karnik,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100945621,Heer Barad,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100612696,Neelofar Srivastava,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100869628,Onkar Gera,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100515296,Kabir Gole,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100513148,Manikya Choudhury,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100450102,Dhanuk Wali,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100329042,Jayan Butala,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100640634,Jayan Doctor,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100146682,Zaina Saran,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100796278,Farhan Kanda,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100189640,Ira Baral,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100434480,Aaryahi Kadakia,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100459527,Hazel Sur,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100212243,Romil Sekhon,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100176922,Seher Shukla,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100710995,Jayant Krishnan,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100751772,Anahita Kaul,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100772999,Myra Bhavsar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100755248,Neysa Kanda,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100268487,Miraan Andra,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100962200,Nitya Arya,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100344447,Dhruv Sharma,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100288040,Stuvan Lalla,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100223642,Ivana Bail,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100884026,Drishya Bumb,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100322722,Hazel Bala,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100765335,Shray Vohra,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100858480,Ira Sheth,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100313597,Ivana Dalal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100973761,Akarsh Aggarwal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100836874,Biju Saxena,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100654791,Divij Kumar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100113006,Abram Bahl,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100480737,Reyansh Sant,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100184032,Taran Joshi,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100812524,Shamik Doctor,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100782502,Lakshit Sawhney,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100117671,Dhanuk Ranganathan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100641482,Pihu Gaba,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100611751,Nayantara Sehgal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100152116,Azad Swamy,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100760683,Advika Behl,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100411020,Ela Chopra,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100261141,Saanvi Dani,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100310037,Saanvi Kapadia,My Preferred CIDCO HOME,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100146886,Kiaan Mangal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100627345,Navya Wali,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100138349,Tiya Verma,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100554918,Renee Som,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100574713,Inaaya  Ram,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100165179,Pari Garde,My Preferred CIDCO HOME,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100301818,Ivana Amble,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100802153,Vaibhav Choudhry,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100717120,Anaya Kurian,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100206401,Gokul Deo,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100295713,Riya Rajan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100866671,Siya Suresh,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100950139,Tiya Singh,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100994790,Samarth Sahota,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100632377,Miraan Dey,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100314774,Emir Jani,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100706845,Jiya Shenoy,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100859778,Aayush Rama,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100174450,Alisha Tripathi,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100773484,Hiran Saini,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100371378,Kabir Sankar,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100188853,Samaira Gade,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100950331,Samar Soman,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100194283,Nirvaan Chakraborty,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100317042,Nitya Mander,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100700851,Kabir Ratti,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100539188,Nakul Balay,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100775742,Aaina Tara,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100913193,Rasha Srivastava,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100916360,Dharmajan Vora,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100888487,Kismat Bava,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100250182,Aradhya Kota,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100878457,Anahita Sibal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100774677,Fateh Agrawal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100704360,Krish Kapadia,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100463446,Khushi Rout,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100146858,Rhea Sama,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100626977,Jayan Sem,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100692900,Vritika Tella,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100627470,Kismat Mall,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100297248,Divit Dhillon,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100235640,Mamooty Johal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100606473,Nitara Kaur,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100111724,Jivika Banerjee,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100760346,Raghav Lad,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100574334,Charvi Dhar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100742423,Zara Suresh,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100917916,Jayesh Goswami,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100931305,Kanav Chanda,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100694257,Azad Kanda,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100236720,Reyansh Balasubramanian,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100609324,Taimur Ratti,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100717620,Mehul Sankar,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100622470,Anaya Bhatt,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100666372,Heer Savant,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100399871,Vritika Toor,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100428065,Shlok Kapoor,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100437974,Ranbir Soni,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100919801,Rohan Edwin,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100858754,Manikya Shah,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100372007,Aaryahi Bhatti,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100901868,Bhavin Rajan,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100298370,Umang Saini,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100684857,Jiya Kuruvilla,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100753940,Aayush Gala,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100960154,Kanav Sarin,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100724657,Ranbir Setty,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100845467,Reyansh Viswanathan,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100364257,Mishti Dass,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100112710,Amira Dass,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100551856,Chirag Swaminathan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100314572,Rania Raj,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100348912,Stuvan Bala,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100571781,Inaaya  Arya,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100150000,Riaan Boase,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100760629,Reyansh Barad,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100418947,Yakshit Balan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100502056,Gokul Choudhury,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100335793,Ranbir Varghese,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100758371,Shanaya Luthra,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100586005,Ranbir Rout,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100983127,Riya Bath,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100671581,Kismat Bajwa,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100760065,Shaan Sekhon,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100993509,Jhanvi Rana,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100692306,Armaan Tank,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100643237,Jiya Seshadri,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100662626,Ranbir Chander,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100550948,Amani Basu,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100366929,Seher Bava,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100163336,Pranay Dyal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100174765,Darshit Char,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100871514,Armaan Bakshi,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100431776,Farhan Sangha,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100676496,Jhanvi Kashyap,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100413060,Mishti Dhingra,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100962916,Anvi Kunda,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100158053,Arhaan Swamy,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100152876,Ishaan Karnik,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100338697,Aarush Brahmbhatt,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100220298,Devansh Sahni,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100599468,Gokul Loyal,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100134999,Purab Zacharia,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100584192,Shayak Ratti,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100517532,Dishani Bala,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100204099,Riya Bumb,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100518695,Madhup Raja,My Preferred CIDCO HOME,General,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100763154,Kaira Arora,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100203118,Anahita Kurian,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100710867,Damini Dasgupta,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100704194,Ira Shah,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100593310,Prerak Sahni,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100441034,Sahil Tara,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100606186,Shayak Rattan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100545960,Hansh Goel,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100825020,Dharmajan Venkataraman,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100555623,Tara Baral,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100223646,Shamik Tak,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100517778,Ayesha Kothari,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100810083,Amani Dhar,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100102891,Ayesha Mann,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100391188,Piya Lanka,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100611687,Baiju Joshi,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100639874,Vihaan Shan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100931221,Divit Sachdev,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100454346,Badal Jaggi,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100908121,Kismat Dutta,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100729444,Jayan Srinivasan,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100248948,Dhruv Uppal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100256462,Hansh Issac,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100310632,Sana Walla,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100797987,Prisha Jaggi,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100458694,Hazel Upadhyay,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100574199,Kiaan Tak,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100605264,Vidur Basak,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100261327,Kartik Hora,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100976705,Jayan Majumdar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100208315,Mishti Wadhwa,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100110585,Zoya Saini,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100389889,Sana Hayre,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100625266,Oorja Kaul,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100357473,Hiran Shenoy,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100845338,Azad Varkey,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100596758,Navya Agarwal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100610112,Anaya Sankar,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100808154,Vaibhav Tailor,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100285248,Siya Goel,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100611713,Indrajit Thaker,My Preferred CIDCO HOME,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100168000,Advik Mani,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100824049,Ehsaan Dhar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100526863,Adira Sheth,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100511035,Dhruv Viswanathan,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100606031,Bhavin Andra,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100969314,Zain Joshi,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100247198,Ishita Talwar,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100575479,Yashvi Acharya,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100170068,Himmat Dyal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100685769,Zoya Madan,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100365647,Lavanya Malhotra,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100732497,Nirvi Wadhwa,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100128065,Heer Chawla,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100981602,Vardaniya Mandal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100820647,Drishya Sahota,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100724978,Eshani Sachar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100371222,Advika Saha,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100402996,Aradhya Batra,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100424126,Kaira Ahuja,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100366856,Nehmat Srivastava,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100255163,Armaan Sankaran,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100119282,Riaan Seshadri,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100920573,Emir Chacko,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100653400,Madhav Suri,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100213164,Taimur Gupta,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100613629,Adira Ghosh,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100931096,Kiaan Char,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100501867,Rhea Divan,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100347212,Romil Shah,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100525082,Saksham Batra,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100809935,Lagan Ramachandran,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100681303,Shray Zacharia,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100986990,Ela Dugar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100247998,Umang Yohannan,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100138752,Renee Cheema,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100146185,Advik Dara,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100157726,Bhamini Gera,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100728524,Pihu Varghese,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100742620,Misha Malhotra,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100698092,Dhanush Saxena,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100515951,Rhea Swamy,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100726176,Anahita Singhal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100791976,Oorja Cherian,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100761561,Kashvi Talwar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100593714,Bhavin Tak,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100164674,Gokul Ramaswamy,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100100623,Uthkarsh Sagar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100758310,Devansh Bir,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100418607,Riya Sampath,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100141187,Shanaya Tella,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100379903,Jayan Yohannan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100336292,Anya Warrior,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100983727,Indrajit Chana,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100426128,Rohan Majumdar,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100584951,Hiran Gole,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100543818,Ishaan Rao,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100184246,Samaira Chana,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100937142,Tushar Manne,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100303051,Indrans Wali,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100116065,Lagan Wason,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100602728,Saksham Walia,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100311843,Shamik Chhabra,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100915684,Himmat Kade,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100885572,Neysa Wable,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100823477,Divij Luthra,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100197319,Gokul Dhingra,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100534337,Navya Dayal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100213038,Gokul Konda,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100650015,Pranay Roy,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100895860,Anahi Zacharia,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100423143,Samarth Mahajan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100197052,Saira Chopra,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100728750,Divyansh Bali,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100934991,Taimur Rana,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100146846,Adah Sankaran,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100539590,Kiara Dua,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100175768,Renee Sachdeva,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100483633,Ishita Ram,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100793051,Anaya Bali,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100721551,Mannat Ramesh,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100296963,Mamooty Balasubramanian,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100279620,Anay Dugar,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100246912,Miraya Sibal,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100193338,Armaan Soman,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100751146,Mohanlal Barman,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100816978,Tiya Salvi,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100347731,Ira Kapoor,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100818954,Azad Swaminathan,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100238422,Baiju Ravi,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100662282,Stuvan Luthra,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100698117,Ishita Virk,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100354101,Myra Borde,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100597929,Suhana Babu,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100328570,Ira Saraf,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100460713,Kanav Chadha,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100557226,Aarav Mani,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100343523,Romil Sani,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100157492,Shamik Savant,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100383210,Tushar Lata,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100926826,Gatik Solanki,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100437026,Mahika Dhawan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100413300,Jhanvi Deol,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100978902,Aarush Chaudry,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100537002,Taimur Sagar,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100341582,Myra Ramakrishnan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100778256,Shaan Loke,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100251197,Kavya Sani,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100535571,Hiran Chad,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100597112,Krish Taneja,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100429384,Ahana  Thakur,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100298021,Dishani Ratti,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100314583,Sara Dhillon,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100190161,Aarna Saha,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100942567,Hridaan Sehgal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100836027,Kimaya Khare,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100137312,Urvi Sandal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100701478,Mahika Hari,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100201863,Ehsaan Goswami,My Preferred CIDCO HOME,General,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100188539,Divit Yogi,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100590851,Prerak Bawa,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100404835,Tejas Sawhney,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100283724,Manikya Jain,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100900155,Kaira Mallick,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100506428,Anahita Bansal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100370748,Reyansh Sanghvi,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100866706,Anahita Khalsa,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100910576,Alia Bawa,My Preferred CIDCO HOME,General,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100190308,Sumer Hegde,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100396401,Sahil Kamdar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100682602,Divit Kulkarni,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100600180,Alisha Dhingra,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100570034,Neysa Dora,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100592717,Kiara Sane,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100492098,Hunar Chacko,My Preferred CIDCO HOME,General,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100645920,Misha Ganesan,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100441583,Prerak Bhandari,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100772550,Heer Khalsa,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100375306,Siya Krishnamurthy,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100537489,Dharmajan Chaudhari,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100188319,Miraya Mammen,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100536734,Shayak Dada,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100175253,Rhea Wagle,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100289551,Ojas Chacko,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100509370,Jivika Bhagat,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100929469,Darshit Kapoor,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100198518,Abram Saraf,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100389116,Neysa Mangat,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100548859,Mehul Jain,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100299724,Priyansh Chandran,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100633525,Yashvi Kapoor,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100227097,Renee Sagar,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100208219,Gatik Devan,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100764398,Bhavin Saran,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100751739,Divyansh Gala,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100868357,Eva Srinivasan,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100819464,Eshani Borra,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100504455,Saira Varkey,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100622789,Damini Handa,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100130671,Divij Balay,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100603732,Badal Aggarwal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100234961,Amira Sekhon,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100225118,Manjari Bhagat,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100471926,Darshit Krish,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100738823,Kimaya Uppal,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100644141,Kanav Soman,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100166499,Mishti Sachdeva,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100963267,Tiya Kanda,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100521588,Shray Raju,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100784563,Rati Chaudry,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100766688,Kiaan Swaminathan,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100669409,Eshani Talwar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100330661,Pihu Gokhale,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100457652,Hridaan Seth,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100685176,Jivin Badal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100803386,Eva Kuruvilla,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100501605,Krish Trivedi,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100667982,Misha Kant,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100537746,Sahil Boase,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100853806,Faiyaz Sinha,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100218860,Indrans Bhat,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100465251,Nishith Chana,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100822264,Vardaniya Kalla,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100451175,Nishith Badami,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100183592,Yasmin Kulkarni,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100188049,Romil Varkey,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100596315,Saira Lall,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100977050,Dhanuk Sekhon,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100420566,Onkar Subramaniam,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100931008,Hansh Ramachandran,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100575497,Bhamini Balay,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100126493,Heer Chandra,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100706036,Pihu Mahajan,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100730130,Arhaan Goel,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100442435,Bhavin Atwal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100457604,Farhan Savant,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100601503,Jhanvi Sundaram,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100355826,Zain Rama,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100975309,Sumer Apte,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100754812,Vedika Gaba,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100509313,Samaira Balay,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100439500,Kimaya Shukla,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100760984,Anika Sampath,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100435183,Badal Kadakia,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100911386,Gatik Gade,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100402825,Ela Banik,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100311775,Ivan Kakar,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100761762,Piya Arora,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100887051,Tejas Mahal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100602329,Ivan Vig,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100255396,Advika Krishna,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100303328,Vihaan Singh,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100436371,Adah Din,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100853338,Ritvik Lanka,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100411462,Amani Aurora,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100150865,Prisha Uppal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100607659,Tejas Hari,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100843420,Gatik Rana,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100100904,Jiya Mane,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100423814,Nitara Andra,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100270434,Anay Kapadia,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100695116,Anvi Varghese,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100431262,Reyansh Loyal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100620739,Lagan Chauhan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100383809,Ahana  Kade,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100915874,Azad Venkataraman,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100286431,Anay Bansal,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100498791,Ehsaan Gupta,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100798176,Priyansh Kara,My Preferred CIDCO HOME,MATHADI KAMGAR,Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100272048,Nishith Saha,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100255557,Aaryahi Rajagopalan,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100771183,Hridaan Kashyap,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100269615,Abram Doctor,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100484242,Mishti Lanka,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100587923,Advika Shenoy,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100694414,Seher Sahota,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100435078,Romil Guha,My Preferred CIDCO HOME,MATHADI KAMGAR,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100121587,Aarush Sibal,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100951006,Mannat Vasa,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100689920,Piya Ratti,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100885951,Kanav Thaman,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100786877,Zoya Krishna,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100847865,Lagan Chokshi,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100269131,Amira Varughese,My Preferred CIDCO HOME,General,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100809567,Rati Bhatti,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100310868,Zoya Sant,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100571136,Khushi Tailor,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100925070,Ryan Dada,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100191473,Shaan Sant,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100480158,Aaina Vasa,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100291923,Gatik Dara,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100459700,Jiya Bora,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100483994,Charvi Kara,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100284237,Mahika Sarma,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100562885,Ehsaan Vig,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100413412,Riaan Atwal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100659807,Mannat Barad,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100958019,Heer Srinivas,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100662695,Ryan Guha,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100707377,Aarush Dugal,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100111160,Tejas Chokshi,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100363558,Piya Rastogi,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100917850,Nehmat Wagle,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100798835,Shaan Barman,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100145029,Keya Ahuja,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100849892,Kismat Balay,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100955354,Nishith Issac,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100988360,Khushi Reddy,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100259358,Vritika Sarma,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100746510,Miraan Kala,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100264986,Diya Joshi,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100401978,Kashvi Tiwari,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100723436,Advika Wagle,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100327866,Nakul Jhaveri,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100914227,Piya Sinha,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100765516,Zeeshan Amble,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100448781,Charvi Mani,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100155679,Ehsaan Bose,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100816847,Hiran Sagar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100425573,Vritika Garde,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100920992,Umang Mall,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100208515,Dharmajan Varty,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100746367,Hunar Basu,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100890987,Charvi Mahajan,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100189525,Riaan Bhatnagar,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100356653,Shalv Seshadri,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100590162,Nirvi Tandon,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100722103,Dhruv Dyal,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100943729,Alisha Aggarwal,My Preferred CIDCO HOME,General,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100949017,Jayant Ratta,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100201117,Sana Khurana,My Preferred CIDCO HOME,General,Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100718973,Madhup Kashyap,My Preferred CIDCO HOME,General,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100124591,Anika Kota,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100993605,Fateh Gulati,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100903219,Zain Dhar,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100786462,Vaibhav Borra,My Preferred CIDCO HOME,General,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100943200,Chirag Kakar,My Preferred CIDCO HOME,General,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100247428,Madhav Zacharia,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100688638,Piya Ravel,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100182458,Vritika Borra,My Preferred CIDCO HOME,MATHADI KAMGAR,Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100217103,Badal Chhabra,My Preferred CIDCO HOME,MATHADI KAMGAR,Vashi Truck Terminal,P52000028311,Vashi Railway Station,2,LIG,322,17,46.7
+'240100124329,Dishani Ramakrishnan,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100647370,Kismat Ram,My Preferred CIDCO HOME,MATHADI KAMGAR,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100857701,Ryan Yogi,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100968833,Samarth Karan,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100546701,Sara Dubey,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100654161,Renee Mahal,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100862816,Pihu Soman,My Preferred CIDCO HOME,General,Kharghar Station,P52000033542,Kharghar Railway Station,0.5,LIG A,398,4,34.2
+'240100157246,Jivika Rastogi,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100328305,Indrajit Bala,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
+'240100708474,Saanvi Gera,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100787123,Hunar Sethi,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Bamandongri,P52000028209,Bamandongri Railway Station,0.5,EWS,322,3,38.6
+'240100162518,Devansh Krish,My Preferred CIDCO HOME,General,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100728482,Charvi Suri,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Mansarovar Railway Station,P52000030419,Mansarovar Railway Station,0.5,LIG,322,2,45.1
+'240100525575,Tanya Lall,My Preferred CIDCO HOME,General,Kharghar (E) Taloja Sector 39,P52000028196,Kharghar Railway Station,8,EWS,322,25,26.1
+'240100824534,Divit Tripathi,My Preferred CIDCO HOME,General,Khandeshwar Railway Station,P52000028246,Khandeshwar Railway Station,0.5,LIG,322,2,48.3
+'240100789514,Aayush Sheth,My Preferred CIDCO HOME,MATHADI KAMGAR,Panvel (W) Bus Terminus,P52000028389,Panvel Railway Station,1,LIG,322,11,41.9
+'240100488442,Ivana Keer,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar Station,P51700030100,Kharghar Railway Station,0.5,LIG B,540,17,97.2
+'240100838488,Arhaan Shere,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Station,P52000032944,Kharghar Railway Station,0.5,LIG,322,15,74.1
+'240100575002,Indranil Karnik,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kalamboli Bus Depot,P52000028183,Panvel Railway Station,5,EWS,322,10,48.3
+'240100334025,Lakshay Mand,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharkopar Plot 3 Sector 16,P52000028420,Kharkopar Railway Station,2,LIG,322,19,40.3
+'240100319449,Amit Kumar Patil,My Preferred CIDCO HOME,MATHADI KAMGAR,Kharkopar 2B,P52000033705,Kharkopar Railway Station,2.5,EWS,322,8,41.9
+'240100395616,Sneha Laxman Naik,My Preferred CIDCO HOME,PHYSICALLY DISABLED,Kharghar Bus Terminus,P52000028204,Kharghar Railway Station,5,LIG B,540,4,46.4
+'240100891343,Sachin Dnyaneshwar Gharat,My Preferred CIDCO HOME,SC (SCHEDULED CASTE),Kharkopar 2A,P52000033704,Kharkopar Railway Station,2,EWS,322,3,38.6
+'240100109036,Swati Vishwanath Mane,My Preferred CIDCO HOME,ST (SCHEDULED TRIBES),Kharghar (E) Taloja Sector 37,P52000028240,Taloje Panchnand Railway Station,3,EWS,322,43,31.9
+'240100891978,Prasad Ajay Sawant,My Preferred CIDCO HOME,RM (RELIGIOUS MINORITIES),Kharghar (E) Taloja Sector 28,P52000028287,Kharghar Railway Station,6,EWS,322,11,25.1
